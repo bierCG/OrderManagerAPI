@@ -1,0 +1,25 @@
+# Ambiente virtual
+venv/
+.env
+.env.*
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# Testes
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Banco de dados
+*.db
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
